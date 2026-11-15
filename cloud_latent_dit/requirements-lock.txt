@@ -1,0 +1,9 @@
+# Observed installed environment; no dependencies were downloaded.
+# Use the scientific virtual environment documented in docs/regional_latent_dit.md.
+numpy==2.2.6
+torch==2.13.0+cu126
+h5py==3.14.0
+scipy==1.15.3
+pyproj==3.8.0
+pandas==2.3.3
+Pillow==12.3.0

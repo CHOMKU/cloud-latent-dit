@@ -1,0 +1,7 @@
+{
+  "raw_root": "data/raw",
+  "run_root": "runs/latent_dit",
+  "cache_root": "cache",
+  "seed": 42,
+  "leads": 20
+}

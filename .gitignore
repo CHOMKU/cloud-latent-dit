@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# training artifacts (too large for git)
+*.pt
+*.ckpt
+*.bin
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.log
+data/
+runs/
+cache/
+
+# keep example figures
+!assets/*.png
+!assets/*.json
