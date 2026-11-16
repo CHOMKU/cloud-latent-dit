@@ -1,0 +1,25 @@
+{
+  "idea": "Pretrained SD VAE (3-ch) fine-tuned on INSAT VIS+TIR1+TIR2. Decode each of 4 latent maps to see Earth vs cloud.",
+  "pretrained": "stabilityai/sd-vae-ft-mse",
+  "n_stamps": 78,
+  "epochs": 12,
+  "lr": 1e-05,
+  "recon_mse_vis": 0.00044441799400374293,
+  "cloud_latent_channels": [
+    0,
+    2
+  ],
+  "earth_latent_channels": [
+    3,
+    1
+  ],
+  "channel_scores_mean_vis_delta": [
+    0.35596203804016113,
+    -0.4100710451602936,
+    -0.15809187293052673,
+    -0.2112656831741333
+  ],
+  "training": [],
+  "checkpoint": "D:\\cloud\\results\\cloud_pretrained_vae_aug2026\\sdvae_finetuned.pt",
+  "output": "D:\\cloud\\results\\cloud_pretrained_vae_aug2026"
+}

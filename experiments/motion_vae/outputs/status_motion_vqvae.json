@@ -1,0 +1,12 @@
+{
+  "phase": "motion_vqvae",
+  "version": "vqvae-v1",
+  "updates": 400,
+  "cap": 400,
+  "loss": 0.7354,
+  "seconds": 560.6,
+  "codes_used": 83,
+  "flow_aligned_latent_distance": 0.157,
+  "scrambled_latent_distance": 0.244,
+  "cold_pixel_mae_k": 16.48
+}

@@ -1,0 +1,14 @@
+{
+  "phase": "motion_vae_v2",
+  "version": "v2-bandgroup",
+  "updates": 1400,
+  "cap": 1400,
+  "loss": 0.2594,
+  "seconds": 2075.3,
+  "flow_aligned_latent_distance": 0.14,
+  "scrambled_latent_distance": 0.834,
+  "cold_pixel_mae_k": 4.74,
+  "v1_flow_aligned": 0.19,
+  "v1_scrambled": 0.755,
+  "v1_cold_pixel_mae_k": 8.05
+}

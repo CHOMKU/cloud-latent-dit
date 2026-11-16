@@ -112,6 +112,7 @@ tests/latent_dit/     unit + integration tests (no full archive required)
 configs/              regional_latent_dit.json
 docs/                 architecture and command notes
 assets/               reconstruction and forecast figures
+experiments/          earlier VAE / diffusion versions that did not beat this package
 ```
 
 ---
@@ -148,6 +149,19 @@ This is a measured research prototype, not an operational GHI product.
 - Pipeline, contracts, resume, and tests are in this repo.
 - Reconstruction of existing cold clouds is useful; **initiation of new cold cells at +3–5 h is not solved**.
 - Checkpoints (~3.5 MB VAE, ~115–180 MB DiT) and the ~450 GB MOSDAC archive stay local.
+
+---
+
+## Earlier VAE and diffusion versions
+
+Other compressors and a pixel-space DDPM were trained on the same INSAT archive. They are in [`experiments/`](experiments/) with code and figures. **None of them beat this CloudVAE + CloudDiT package** on cold-cloud reconstruction or 5-hour forecast structure.
+
+| Version | Result vs this repo |
+|---|---|
+| Motion VAE v1 / v2 / VQ-VAE | Flow identity improved; cold-pixel MAE 3.3–16 K vs CloudVAE ~2 K TIR1 |
+| Stamp ConvVAE / SD-VAE (78 August frames) | Reconstructs stamps; no regional 5-hour model |
+| Earth/cloud two-head VAE | Reconstructs India TIR; inferred background still contains cloud |
+| Pixel DDPM residual (2 h) | Ensemble mean matches the SimVP backbone; no new-cloud formation skill |
 
 ---
 

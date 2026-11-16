@@ -1,0 +1,11 @@
+{
+  "phase": "motion_vae",
+  "updates": 15000,
+  "cap": 15000,
+  "loss": 0.1406,
+  "seconds": 23035.1,
+  "ready_train": 681,
+  "flow_aligned_latent_distance": 0.117,
+  "scrambled_latent_distance": 0.895,
+  "cold_pixel_mae_k": 3.31
+}

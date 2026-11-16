@@ -1,0 +1,48 @@
+{
+  "status": "PASS: implementation artifacts and identities verified; physical separation not established",
+  "data_fingerprint": "f1358680de69bdd1fca34d475b6374fb18456ea97b2c153b7135ff2ee14772b5",
+  "reference_sha256": "87dbe05957efce675925e18c2987d89eb947e4c9e836c86dcb43eb8e84e1edd1",
+  "projection_audit": "Every accepted raw source checked before cache reuse",
+  "models": {
+    "seed_42/pretrain": {
+      "checkpoint_sha256": "aa37d4bb5aabe13b6849ca392a9668287154c1b70bc7a618679b2c47e81831b4",
+      "selected_epoch": 6,
+      "frozen_teacher_sha256": "aa37d4bb5aabe13b6849ca392a9668287154c1b70bc7a618679b2c47e81831b4",
+      "teacher_binding": "verified original frozen-reference archive (first-run checkpoint)"
+    },
+    "seed_42/split": {
+      "checkpoint_sha256": "5506e20551b616ffc8f030210a662a39516621e87d76c178ea3d368ab7c60a94",
+      "selected_epoch": 8,
+      "frozen_teacher_sha256": "aa37d4bb5aabe13b6849ca392a9668287154c1b70bc7a618679b2c47e81831b4",
+      "teacher_binding": "verified original frozen-reference archive (first-run checkpoint)"
+    },
+    "seed_42/split_no_reference": {
+      "checkpoint_sha256": "7c413bed8b11c254711e9ba5d03fe4d59e6531909aaa3f8fc4fcb3e495ba5942",
+      "selected_epoch": 8,
+      "frozen_teacher_sha256": "aa37d4bb5aabe13b6849ca392a9668287154c1b70bc7a618679b2c47e81831b4",
+      "teacher_binding": "verified original frozen-reference archive (first-run checkpoint)"
+    },
+    "seed_137/pretrain": {
+      "checkpoint_sha256": "6d0af2557663ab92c054c52dddf35b71f6b82bcf72c64a0c181cadd41f003a13",
+      "selected_epoch": 6,
+      "frozen_teacher_sha256": "6d0af2557663ab92c054c52dddf35b71f6b82bcf72c64a0c181cadd41f003a13",
+      "teacher_binding": "verified original frozen-reference archive (first-run checkpoint)"
+    },
+    "seed_137/split": {
+      "checkpoint_sha256": "257a4786795954e12c6b596ec413ecedf7e7010806f37374aa6c41afcc5bbfec",
+      "selected_epoch": 7,
+      "frozen_teacher_sha256": "6d0af2557663ab92c054c52dddf35b71f6b82bcf72c64a0c181cadd41f003a13",
+      "teacher_binding": "verified original frozen-reference archive (first-run checkpoint)"
+    }
+  },
+  "india_array_shape": [
+    952,
+    848
+  ],
+  "latent_array_shape": [
+    64,
+    119,
+    106
+  ],
+  "valid_latent_cells": 12390
+}

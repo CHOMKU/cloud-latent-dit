@@ -1,0 +1,41 @@
+{
+  "phase": "vae_completed",
+  "updates": 17500,
+  "cap": 20000,
+  "gate": {
+    "passed": false,
+    "status": "failed",
+    "nonfinite_predictions_on_observed_pixels": 0,
+    "mae_k": [
+      1.1135200262069702,
+      1.018686056137085,
+      0.4104125499725342
+    ],
+    "p95_absolute_error_k": [
+      3.512054443359375,
+      3.35662841796875,
+      1.095855712890625
+    ],
+    "channel_counts": [
+      987088,
+      987088,
+      987088
+    ],
+    "object_count": 256,
+    "objects_retained": 181,
+    "object_recall": 0.70703125,
+    "threshold_k": 245.0,
+    "minimum_object_area": 4,
+    "minimum_iou": 0.5,
+    "requirements": {
+      "max_channel_mae_k": 1.0,
+      "minimum_object_recall": 0.9
+    }
+  },
+  "coverage": {
+    "epoch": 0,
+    "cases": 1024,
+    "temporal_groups": 32
+  },
+  "source_hash": "cb15f7d29faa8b0411dfea4fc00e6889f3980c9dfe5fd137192226076b0a8e3c"
+}

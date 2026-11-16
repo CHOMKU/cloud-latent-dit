@@ -1,0 +1,47 @@
+{
+  "windows": 120,
+  "members": 8,
+  "formation_events_in_sample": 0,
+  "formation_detected_by_ensemble": 0,
+  "formation_detected_by_deterministic": 0,
+  "leads_min": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120
+  ],
+  "MAE_ensemble_mean": [
+    0.0167,
+    0.0226,
+    0.0347,
+    0.042,
+    0.0514,
+    0.0576,
+    0.0656,
+    0.0754
+  ],
+  "MAE_deterministic": [
+    0.0153,
+    0.0219,
+    0.0346,
+    0.0422,
+    0.0514,
+    0.0568,
+    0.0647,
+    0.0702
+  ],
+  "ensemble_spread": [
+    0.0084,
+    0.0089,
+    0.0098,
+    0.0095,
+    0.0093,
+    0.0094,
+    0.0102,
+    0.0116
+  ]
+}
