@@ -3,6 +3,7 @@
 **Regional 5-hour INSAT cloud nowcasting** with a conditional VAE and a spatiotemporal latent diffusion transformer.
 
 Author: [Shubham Pratap](https://github.com/CHOMKU) · IIT Delhi · Applied Scientist track  
+Supervisor: **Prof. Amit Mehndiratta**, Joint Professor, IIT Delhi and AIIMS New Delhi  
 Site: Patnagarh, Odisha (20.712°N, 83.227°E)  
 Horizon: **20 leads × 15 min = 5 hours** of TIR1 / TIR2 / water-vapour brightness temperature (Kelvin)
 
