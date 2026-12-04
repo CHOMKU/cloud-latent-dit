@@ -6,7 +6,7 @@ Author: [Shubham Pratap](https://github.com/CHOMKU) · IIT Delhi · Applied Scie
 Site: Patnagarh, Odisha (20.712°N, 83.227°E)  
 Horizon: **20 leads × 15 min = 5 hours** of TIR1 / TIR2 / water-vapour brightness temperature (Kelvin)
 
-This repository is the research package behind a full regional training loop: archive indexing, masked reconstruction, optical-flow contrastive identity, v-prediction diffusion, DDIM sampling, and site-product export. Satellite HDF5 archives and trained checkpoints are **not** included (they are tens to hundreds of GB). The code, tests, and example figures are.
+This repository is the research package behind a full regional training loop: archive indexing, masked reconstruction, optical-flow contrastive identity, v-prediction diffusion, DDIM sampling, and site-product export. Full satellite HDF5 archives are **not** included. Selected **CloudVAE checkpoints** live under [`checkpoints/`](checkpoints/) via Git LFS (see that folder’s README for true-val MAE / recall).
 
 ---
 
