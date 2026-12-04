@@ -24,6 +24,9 @@ data/
 runs/
 cache/
 
+# keep selected CloudVAE weights (Git LFS)
+!checkpoints/*.pt
+
 # keep example figures
 !assets/*.png
 !assets/*.json
